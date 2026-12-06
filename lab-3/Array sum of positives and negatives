@@ -1,0 +1,25 @@
+#include <stdio.h>
+
+int main() {
+    int a[10];
+    int n, i, psum = 0, nsum = 0;
+
+    scanf("%d", &n);
+
+    for (i = 0; i < n; i++) {
+        scanf("%d", &a[i]);
+    }
+
+    for (i = 0; i < n; i++) {
+        if (a[i] > 0) {
+            psum = psum + a[i];
+        } else {
+            nsum = nsum + a[i];
+        }
+    }
+
+    printf("%d\n", psum);
+    printf("%d\n", nsum);
+
+    return 0;
+}
