@@ -1,0 +1,30 @@
+#include <stdio.h>
+#include <math.h>
+
+int main() {
+    int n, i;
+    double sum = 0, mean, variance = 0, a[100];
+
+    printf("Enter the number of values: ");
+    scanf("%d", &n);
+
+    printf("Enter values : ");
+    for (i = 0; i < n; i++) {
+        scanf("%lf", &a[i]);
+        sum += a[i];
+    }
+
+    mean = sum / n;
+
+    for (i = 0; i < n; i++) {
+        variance += (a[i] - mean) * (a[i] - mean);
+    }
+
+    variance /= n;
+
+    printf("Mean = %.2lf\n", mean);
+    printf("Variance = %.2lf\n", variance);
+    printf("Deviation = %.2lf\n", sqrt(variance));
+
+    return 0;
+}
